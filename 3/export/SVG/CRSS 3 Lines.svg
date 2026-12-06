@@ -393,10 +393,6 @@
       </g>
       <line id="Yellow_WIP" data-name="Yellow WIP" class="cls-12" x1="360" y1="721" x2="360" y2="576"/>
       <line id="Lime_WIP" data-name="Lime WIP" class="cls-12" x1="744" y1="191" x2="799" y2="191"/>
-      <g id="Line_8_Conception_-_Multiple_WIP" data-name="Line 8 Conception - Multiple WIP">
-        <line class="cls-12" x1="696" y1="456" x2="756" y2="456"/>
-        <line class="cls-12" x1="768" y1="468" x2="840" y2="468"/>
-      </g>
     </g>
     <g id="Stations">
       <g id="Integrations">
@@ -615,7 +611,7 @@
     </g>
     <text class="cls-37" transform="translate(632 340)"><tspan class="cls-59" x="0" y="0">F</tspan><tspan x="6.84" y="0">aux Tilapia</tspan></text>
     <text class="cls-37" transform="translate(283.49 469)"><tspan x="0" y="0">Demiu</tspan><tspan class="cls-40" x="37.49" y="0">r</tspan><tspan x="42.08" y="0">go</tspan></text>
-    <text class="cls-37" transform="translate(772.05 460) rotate(-45)"><tspan class="cls-75" x="0" y="0">R</tspan><tspan x="7.73" y="0">eid</tspan></text>
+    <text class="cls-37" transform="translate(772 456) rotate(-45)"><tspan class="cls-75" x="0" y="0">R</tspan><tspan x="7.73" y="0">eid</tspan></text>
     <text class="cls-37" transform="translate(840 456) rotate(-45)"><tspan x="0" y="0">Gl</tspan><tspan class="cls-71" x="12.26" y="0">o</tspan><tspan x="19.45" y="0">ws</tspan><tspan class="cls-48" x="36.38" y="0">t</tspan><tspan x="40.65" y="0">one</tspan></text>
   </g>
   <g id="Box_Things" data-name="Box Things">
